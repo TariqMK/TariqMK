@@ -8,6 +8,8 @@ Outside of this sphere, I'm a reader, photographer and author.
 
 I'm confident that the applications I've made can help others too, so check out some of my repos!
 
-[![RepoRadar stats](https://tariqmk.github.io/RepoRadar/card.svg)](https://tariqmk.github.io/RepoRadar/)
+<p align="center">
+  <a href="https://tariqmk.github.io/RepoRadar/"><img src="https://tariqmk.github.io/RepoRadar/card.svg" alt="RepoRadar stats"></a>
+</p>
 
 [Something I made helped?](https://buy.stripe.com/8x228sd3Cc75c4YcQncEw00) 
