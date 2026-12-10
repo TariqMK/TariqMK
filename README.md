@@ -12,4 +12,6 @@ I'm confident that the applications I've made can help others too, so check out 
   <a href="https://tariqmk.github.io/RepoRadar/"><img src="https://tariqmk.github.io/RepoRadar/card.svg" alt="RepoRadar stats"></a>
 </p>
 
-[Something I made helped?](https://buy.stripe.com/8x228sd3Cc75c4YcQncEw00) 
+<p align="center">
+  <a href="https://buy.stripe.com/8x228sd3Cc75c4YcQncEw00">Something I made helped?</a>
+</p> 
